@@ -1,5 +1,7 @@
 # Channels: IPTV for IINA
 
+> Upstream-tracking fork. This checkout uses the original Channels identifier and update repository; it is not an independently released HomeDocker plugin. Install from the upstream repository below unless you are deliberately testing fork source.
+
 An [IINA](https://iina.io) plugin that turns an M3U playlist into a channel
 browser, with search, groups and a now/next guide.
 
